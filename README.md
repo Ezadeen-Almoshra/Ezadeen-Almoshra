@@ -30,8 +30,8 @@
   <a href="https://ezadeen.dev">
     <img src="https://img.shields.io/badge/Portfolio-ezadeen.dev-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
   </a>
-  <a href="mailto:ezadeeeeen@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ezadeeeeen@gmail.com-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:ezadeen.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ezadeen.dev@gmail.com-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -220,8 +220,8 @@ I have been building production software since January 2022, including two full-
 <a href="https://www.linkedin.com/in/ezadeen-almoshra">
   <img src="https://img.shields.io/badge/LinkedIn-Ezadeen_Almoshra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:ezadeeeeen@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-ezadeeeeen@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+<a href="mailto:ezadeen.dev@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-ezadeen.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 <a href="https://github.com/Ezadeen-Almoshra">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
