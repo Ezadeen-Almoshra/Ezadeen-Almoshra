@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="160" viewBox="0 0 880 160" role="img" aria-labelledby="t d">
+<title id="t">Things I've built</title><desc id="d">A selection of projects I've worked on, from management systems and SaaS platforms to websites and apps.</desc>
+<style>
+  .in { animation: up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 0%, 100% { opacity: 0.25; transform: scale(1); } 50% { opacity: 0; transform: scale(2.6); } }
+  @media (prefers-reduced-motion: reduce) { .in, .pulse { animation: none; } .pulse { opacity: 0; } }
+</style>
+<defs><clipPath id="card"><rect width="880" height="160" rx="20"/></clipPath></defs>
+<g clip-path="url(#card)"><rect width="880" height="160" fill="#0b0c1f"/><text class="in" x="48" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#66e3d3">SELECTED WORK</text><text class="in" style="animation-delay:.08s" x="48" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.6" fill="#eef0fa">Things I've built</text><text class="in" style="animation-delay:.14s" x="48" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#a8adc8">A selection of projects I've worked on, from management systems and SaaS platforms to websites and apps.</text></g>
+<rect x="0.5" y="0.5" width="879" height="159" rx="19.5" fill="none" stroke="#262a4d"/>
+</svg>

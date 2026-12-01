@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="210" viewBox="0 0 880 210" role="img" aria-labelledby="t d">
+<title id="t">Let's talk.</title><desc id="d">Have a role, a project idea, or just a question? Drop me a message — I usually reply within a day.</desc>
+<style>
+  .in { animation: up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 0%, 100% { opacity: 0.25; transform: scale(1); } 50% { opacity: 0; transform: scale(2.6); } }
+  @media (prefers-reduced-motion: reduce) { .in, .pulse { animation: none; } .pulse { opacity: 0; } }
+</style>
+<defs><radialGradient id="ctaGlow" cx="0.86" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#164fc4" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#164fc4" stop-opacity="0"/>
+  </radialGradient><clipPath id="card"><rect width="880" height="210" rx="20"/></clipPath></defs>
+<g clip-path="url(#card)"><rect width="880" height="210" fill="#0b0c1f"/>
+<rect width="880" height="210" fill="url(#ctaGlow)"/>
+<text class="in" x="48" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#66e3d3">GET IN TOUCH</text>
+<text class="in" style="animation-delay:.08s" x="45" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-2" fill="#eef0fa">Let's talk.</text>
+<text class="in" x="48" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#a8adc8" style="animation-delay:.16s"><tspan x="48" dy="0">Have a role, a project idea, or just a question? Drop me a</tspan><tspan x="48" dy="24">message — I usually reply within a day.</tspan></text>
+<g class="in" style="animation-delay:.24s">
+  <text x="832" y="122" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#eef0fa">ezadeen.dev@gmail.com</text>
+  <text x="832" y="148" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#6f7497">+967 736 508 732</text>
+</g></g>
+<rect x="0.5" y="0.5" width="879" height="209" rx="19.5" fill="none" stroke="#262a4d"/>
+</svg>

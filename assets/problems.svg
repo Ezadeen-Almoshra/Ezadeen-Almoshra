@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="684" viewBox="0 0 880 684" role="img" aria-labelledby="t d">
+<title id="t">Sound familiar?</title><desc id="d">We type every invoice by hand, then send it to the tax authority. Invoices that create, sign and send themselves to ZATCA, and land in the accounting system. Customers call to order, then call again to ask where the driver is. An online store with subscriptions, online payment and live tracking of every delivery. Our cars, drivers and repairs live in a dozen spreadsheets. One dashboard for vehicles, drivers, maintenance and accidents, with live GPS on a map. Loans and bank payments are tracked on paper and in emails. Treasury tracking with installment schedules and approvals, posted straight to the books. When the internet drops, students lose their exam answers. Online exams that save every answer on the device and sync the moment the connection returns. Our shops and head office never see the same numbers. Point-of-sale for every branch, connected to head-office accounting and e-invoicing.</desc>
+<style>
+  .in { animation: up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 0%, 100% { opacity: 0.25; transform: scale(1); } 50% { opacity: 0; transform: scale(2.6); } }
+  @media (prefers-reduced-motion: reduce) { .in, .pulse { animation: none; } .pulse { opacity: 0; } }
+</style>
+<defs><clipPath id="card"><rect width="880" height="684" rx="20"/></clipPath></defs>
+<g clip-path="url(#card)"><rect width="880" height="684" fill="#0b0c1f"/><text class="in" x="48" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#66e3d3">WHAT I'VE SOLVED</text><text class="in" style="animation-delay:.08s" x="48" y="100" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.6" fill="#eef0fa">Sound familiar?</text><text class="in" style="animation-delay:.14s" x="48" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#a8adc8">Everyday hassles, and how they got easier.</text><g class="in" style="animation-delay:0.2s">
+<line x1="48" y1="170" x2="832" y2="170" stroke="#262a4d"/>
+<text x="48" y="196" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#a8adc8" style="font-style:italic"><tspan x="48" dy="0">“We type every invoice by hand, then send it</tspan><tspan x="48" dy="23">to the tax authority.”</tspan></text>
+<text x="422" y="196" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#66e3d3">→</text>
+<text x="456" y="196" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#eef0fa"><tspan x="456" dy="0">Invoices that create, sign and send themselves to</tspan><tspan x="456" dy="23">ZATCA, and land in the accounting system.</tspan></text>
+</g><g class="in" style="animation-delay:0.26s">
+<line x1="48" y1="250" x2="832" y2="250" stroke="#262a4d"/>
+<text x="48" y="276" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#a8adc8" style="font-style:italic"><tspan x="48" dy="0">“Customers call to order, then call again to</tspan><tspan x="48" dy="23">ask where the driver is.”</tspan></text>
+<text x="422" y="276" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#66e3d3">→</text>
+<text x="456" y="276" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#eef0fa"><tspan x="456" dy="0">An online store with subscriptions, online payment</tspan><tspan x="456" dy="23">and live tracking of every delivery.</tspan></text>
+</g><g class="in" style="animation-delay:0.32s">
+<line x1="48" y1="330" x2="832" y2="330" stroke="#262a4d"/>
+<text x="48" y="356" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#a8adc8" style="font-style:italic"><tspan x="48" dy="0">“Our cars, drivers and repairs live in a dozen</tspan><tspan x="48" dy="23">spreadsheets.”</tspan></text>
+<text x="422" y="356" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#66e3d3">→</text>
+<text x="456" y="356" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#eef0fa"><tspan x="456" dy="0">One dashboard for vehicles, drivers, maintenance</tspan><tspan x="456" dy="23">and accidents, with live GPS on a map.</tspan></text>
+</g><g class="in" style="animation-delay:0.38s">
+<line x1="48" y1="410" x2="832" y2="410" stroke="#262a4d"/>
+<text x="48" y="436" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#a8adc8" style="font-style:italic"><tspan x="48" dy="0">“Loans and bank payments are tracked on paper</tspan><tspan x="48" dy="23">and in emails.”</tspan></text>
+<text x="422" y="436" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#66e3d3">→</text>
+<text x="456" y="436" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#eef0fa"><tspan x="456" dy="0">Treasury tracking with installment schedules and</tspan><tspan x="456" dy="23">approvals, posted straight to the books.</tspan></text>
+</g><g class="in" style="animation-delay:0.44s">
+<line x1="48" y1="490" x2="832" y2="490" stroke="#262a4d"/>
+<text x="48" y="516" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#a8adc8" style="font-style:italic"><tspan x="48" dy="0">“When the internet drops, students lose their</tspan><tspan x="48" dy="23">exam answers.”</tspan></text>
+<text x="422" y="516" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#66e3d3">→</text>
+<text x="456" y="516" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#eef0fa"><tspan x="456" dy="0">Online exams that save every answer on the device</tspan><tspan x="456" dy="23">and sync the moment the connection returns.</tspan></text>
+</g><g class="in" style="animation-delay:0.5s">
+<line x1="48" y1="570" x2="832" y2="570" stroke="#262a4d"/>
+<text x="48" y="596" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#a8adc8" style="font-style:italic"><tspan x="48" dy="0">“Our shops and head office never see the same</tspan><tspan x="48" dy="23">numbers.”</tspan></text>
+<text x="422" y="596" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#66e3d3">→</text>
+<text x="456" y="596" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#eef0fa"><tspan x="456" dy="0">Point-of-sale for every branch, connected to</tspan><tspan x="456" dy="23">head-office accounting and e-invoicing.</tspan></text>
+</g></g>
+<rect x="0.5" y="0.5" width="879" height="683" rx="19.5" fill="none" stroke="#262a4d"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="128" viewBox="0 0 880 128" role="img" aria-labelledby="t d">
+<title id="t">At a glance</title><desc id="d">4+ years shipping production software. 2 years full-time at SEQA Group. 6 products built and delivered. 12 integrations, from ZATCA to SAP B1</desc>
+<style>
+  .in { animation: up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 0%, 100% { opacity: 0.25; transform: scale(1); } 50% { opacity: 0; transform: scale(2.6); } }
+  @media (prefers-reduced-motion: reduce) { .in, .pulse { animation: none; } .pulse { opacity: 0; } }
+</style>
+<defs><clipPath id="card"><rect width="880" height="128" rx="20"/></clipPath></defs>
+<g clip-path="url(#card)"><rect width="880" height="128" fill="#0b0c1f"/><g class="in" style="animation-delay:0s">
+<text x="19" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#66e3d3">4+</text>
+<text x="77.80000000000001" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#a8adc8"><tspan x="77.80000000000001" dy="0">years shipping</tspan><tspan x="77.80000000000001" dy="19">production software</tspan></text>
+</g><line x1="220" y1="28" x2="220" y2="100" stroke="#262a4d"/><g class="in" style="animation-delay:0.08s">
+<text x="263" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#eef0fa">2</text>
+<text x="299.4" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#a8adc8"><tspan x="299.4" dy="0">years full-time</tspan><tspan x="299.4" dy="19">at SEQA Group</tspan></text>
+</g><line x1="440" y1="28" x2="440" y2="100" stroke="#262a4d"/><g class="in" style="animation-delay:0.16s">
+<text x="486" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#eef0fa">6</text>
+<text x="522.4" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#a8adc8"><tspan x="522.4" dy="0">products built</tspan><tspan x="522.4" dy="19">and delivered</tspan></text>
+</g><line x1="660" y1="28" x2="660" y2="100" stroke="#262a4d"/><g class="in" style="animation-delay:0.24s">
+<text x="682" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#eef0fa">12</text>
+<text x="740.8" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#a8adc8"><tspan x="740.8" dy="0">integrations, from</tspan><tspan x="740.8" dy="19">ZATCA to SAP B1</tspan></text>
+</g></g>
+<rect x="0.5" y="0.5" width="879" height="127" rx="19.5" fill="none" stroke="#262a4d"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="432" height="284" viewBox="0 0 432 284" role="img" aria-labelledby="t d">
+<title id="t">Insurance Management System</title><desc id="d">EWA Insurance. Keeps insurance policies, customers and claims in one system.</desc>
+<style>
+  .in { animation: up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 0%, 100% { opacity: 0.25; transform: scale(1); } 50% { opacity: 0; transform: scale(2.6); } }
+  @media (prefers-reduced-motion: reduce) { .in, .pulse { animation: none; } .pulse { opacity: 0; } }
+</style>
+<defs><clipPath id="card"><rect width="432" height="284" rx="20"/></clipPath></defs>
+<g clip-path="url(#card)"><rect width="432" height="284" fill="#0b0c1f"/>
+<rect width="432" height="3" fill="#7eacff" opacity="0.9"/>
+<text x="28" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="#66e3d3">EWA INSURANCE</text>
+<text x="404" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#6f7497">2023 · Private</text>
+<text x="28" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#eef0fa" style="letter-spacing:-0.3px"><tspan x="28" dy="0">Insurance Management System</tspan></text>
+<text x="28" y="126" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#a8adc8"><tspan x="28" dy="0">Keeps insurance policies, customers and claims in</tspan><tspan x="28" dy="22">one system.</tspan></text>
+<g><rect x="28" y="230" width="58" height="26" rx="13" fill="#181b38" stroke="#262a4d"/><text x="57" y="247.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a8adc8">React</text></g><g><rect x="94" y="230" width="72" height="26" rx="13" fill="#181b38" stroke="#262a4d"/><text x="130" y="247.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a8adc8">Node.js</text></g><g><rect x="174" y="230" width="72" height="26" rx="13" fill="#181b38" stroke="#262a4d"/><text x="210" y="247.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a8adc8">MongoDB</text></g></g>
+<rect x="0.5" y="0.5" width="431" height="283" rx="19.5" fill="none" stroke="#262a4d"/>
+</svg>
